@@ -1,2 +1,30 @@
-# Canada-retail-analysis
-Analysis of Canadian retail sales (2021-2025) using Excel
+# Canada Retail Sales Analysis
+
+## Business Question
+Which province and retail sector offer the best opportunity for a new store?
+
+## Data
+- Source: Statistics Canada, Table 20-10-0056-01
+- Period: January 2021 to December 2025
+- Values: thousands of Canadian dollars
+
+## Tools
+Excel (Power Query, Pivot Tables)
+
+## Data Cleaning
+- Kept unadjusted data to avoid double counting
+- Kept the 13 provinces and territories only
+- Removed unused columns and renamed the rest
+- Kept missing values empty (not replaced with zero)
+
+## Key Findings
+- Ontario, Quebec and British Columbia account for about 74% of 2025 sales
+- Ontario is the largest market (37.7%) and grew 19.9% from 2021 to 2025
+- Nunavut grew fastest (26.5%) but is only 0.1% of the market
+
+## Recommendation
+Ontario is the strongest candidate so far. Sector analysis is in progress.
+
+## Limitations
+- Sales are not adjusted for inflation
+- No data on competition, rent or population
