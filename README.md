@@ -16,6 +16,7 @@ Excel (Power Query, Pivot Tables)
 - Kept the 13 provinces and territories only
 - Removed unused columns and renamed the rest
 - Kept missing values empty (not replaced with zero)
+- Found and removed duplicated monthly records (adjusted and unadjusted values)
 
 ## Key Findings
 - Ontario, Quebec and British Columbia account for about 74% of 2025 sales
