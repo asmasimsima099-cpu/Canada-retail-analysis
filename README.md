@@ -27,8 +27,8 @@ Excel (Power Query, Pivot Tables)
 6- Health and personal care grew every year (+21.6%)
 
 ## Recommendation
-. Ontario is the strongest candidate so far. Sector analysis is in progress.
-. Consider a health and personal care store in Ontario
+- Ontario is the strongest candidate so far. Sector analysis is in progress.
+- Consider a health and personal care store in Ontario
 
 ## Limitations
 - Sales are not adjusted for inflation
