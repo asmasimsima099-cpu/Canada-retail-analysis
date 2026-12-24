@@ -19,12 +19,16 @@ Excel (Power Query, Pivot Tables)
 - Found and removed duplicated monthly records (adjusted and unadjusted values)
 
 ## Key Findings
-- Ontario, Quebec and British Columbia account for about 74% of 2025 sales
-- Ontario is the largest market (37.7%) and grew 19.9% from 2021 to 2025
-- Nunavut grew fastest (26.5%) but is only 0.1% of the market
+1- Ontario, Quebec and British Columbia account for about 74% of 2025 sales
+2- Ontario is the largest market (37.7%) and grew 19.9% from 2021 to 2025
+3- Nunavut grew fastest (26.5%) but is only 0.1% of the market
+4- Ontario is the largest market: 37.9% of 2025 sales
+5- Motor vehicles is Ontario's largest sector (26.6%)
+6- Health and personal care grew every year (+21.6%)
 
 ## Recommendation
-Ontario is the strongest candidate so far. Sector analysis is in progress.
+. Ontario is the strongest candidate so far. Sector analysis is in progress.
+. Consider a health and personal care store in Ontario
 
 ## Limitations
 - Sales are not adjusted for inflation
